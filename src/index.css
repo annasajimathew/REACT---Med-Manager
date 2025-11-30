@@ -1,0 +1,67 @@
+
+  .nav-link:hover{
+    border-radius: 5px;
+    background-color: rgba(246, 242, 242, 0.5);
+  }
+  
+  .home-link{
+    border: solid cornsilk 2px;
+  }
+  .home-link:hover {
+    
+    border: solid 3px;
+    border-color: #deb887;
+    
+    
+  }
+  .fql:hover{
+   border-radius: 5px;
+    background-color: rgba(246, 242, 242, 0.5);
+    
+  }
+
+  
+
+
+/* responsive */
+/* Make all cards same height */
+.container .d-flex.flex-column.align-items-center {
+  flex: 1 1 250px; /* allows responsive width */
+  min-height: 250px; /* same height for all cards */
+}
+
+/* Section 1 and 2 cards gap and wrap on small screens */
+@media (max-width: 768px) {
+  .container .d-flex.flex-wrap {
+    flex-direction: column !important;
+    align-items: center;
+  }
+
+  .container .d-flex.flex-wrap > div {
+    width: 100% !important;
+    max-width: 300px;
+  }
+
+  /* Reduce padding for smaller screens */
+  .container[style*="padding: 50px"] {
+    padding: 30px 20px !important;
+  }
+
+  .container[style*="padding: 40px 50px"] {
+    padding: 30px 20px !important;
+  }
+
+  h1, h2 {
+    font-size: 1.5rem !important;
+  }
+
+  p {
+    font-size: 0.9rem !important;
+  }
+
+  .btn.home-link {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+}
